@@ -1,0 +1,11 @@
+python-dotenv
+langchain-google-genai
+langchain
+langgraph
+fastapi
+uvicorn[standard]
+langchain-chroma
+pypdf
+python-multipart
+pydantic-settings
+langchain-text-splitters
