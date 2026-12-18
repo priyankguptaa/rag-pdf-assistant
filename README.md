@@ -192,6 +192,6 @@ Through this project, I gained practical experience with:
 
 **Priyank Gupta**
 
-GitHub: https://github.com/YOUR_GITHUB_USERNAME
+GitHub: https://github.com/priyankguptaa
 
 Docker Hub: https://hub.docker.com/u/priyankgupta01
